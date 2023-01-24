@@ -129,3 +129,44 @@
   * When I'm on the `/recipe/:id` page:
     * I can click "Delete" to permanently delete rating I have shared.
       * So that when I realize I shouldn't have publicly rate a recipe wrong so that I can easily remove it.
+
+## Notes
+
+### Create Note  
+
+* As a logged in user, I want to be able to leave a note for a recipe.
+  * When I'm on the `/recipe/:id` page:
+    * I can write and submit a note for a recipe.
+      * So that I can share my opinion after cooking this recipe. 
+
+### Viewing Notes
+
+* As a logged in user, I want to be able to view other users notes for recipes.
+  * When I'm on the `/recipes/;id` page:
+    * I can view the recently notes for a recipe.
+
+### Updating Notes
+
+* As a logged in user, I want to be able to edit my created note by clicking an Edit button associated with the note anywhere that recipe appears.
+  * When I'm on the `/recipes/:id` page:
+    * I can click "Edit" to make permanent changes to the note I created to a specific recipe.
+      * So that I can fix any errors I make in my note.
+
+### Deleting Notes
+
+* As a logged in user, I want to be able to delete my note for a specific recipe by clicking a Delete button associated with the note anywhere that rating appears.
+  * When I'm on the `/recipe/:id` page:
+    * I can click "Delete" to permanently delete note I have shared.
+      * So that when I realize I shouldn't have publicly said something so that I can easily remove it.
+
+## Search
+
+* As a logged in user, I want to be able to search for a specific recipes and ingredient.
+  * When I'm on the `/home` page:
+    * I can write and submit a search keyword to find a recipe including specific ingredients.
+    
+
+## Images
+* As a logged in user, I want to be able to upload an image for my created recipes(using AWS).
+  * When I'm on the `/new-recipe` page:
+    * I can upload an image to my recipe.
