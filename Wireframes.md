@@ -7,4 +7,4 @@
 * Login/Sign Up Form
  * Background Color: #fff
 
-Link of wireframe on figma: https://www.figma.com/file/Ui18vOyTlj7xBO2Z8ZIJRl/Untitled?node-id=0%3A1&t=jDuVofsXhqOVUtzi-1 <p>
+Link of wireframe on figma: https://www.figma.com/file/Ui18vOyTlj7xBO2Z8ZIJRl/Untitled?node-id=0%3A1&t=jDuVofsXhqOVUtzi-1 <p![image](https://user-images.githubusercontent.com/103335728/214349612-5a505232-8841-4c70-9c22-adc45c7d3471.png)
