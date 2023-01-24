@@ -24,8 +24,8 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/home` page to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on the `/home' page:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
@@ -33,40 +33,99 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying recent recipes.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Recipes
 
-### Create FauxTweets
+### Create Recipes 
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new Recipe.
+  * When I'm on the `/new-recipe` page:
+    * I can write and submit a new recipe.
+      * So that I can share my favorite recipes with my friends.
 
-### Viewing FauxTweets
+### Viewing Recipes
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in user, I want to be able to view a selection of the most recent recipes.
+  * When I'm on the `/home` page:
+    * I can view the recently posted recipes.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I want to be able to view a specific recipe and its associated ingredients and instructions.
+  * When I'm on the `/recipe/:id` page:
+    * I can view the content of the recipe, as well as the associated ingredients and instructions.
+      * So that I can read the recipe and know what ingredients I should be having to cook it.
 
-### Updating FauxTweets
+### Updating Recipe
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my created recipe by clicking an Edit button associated with the recipe anywhere that recipe appears.
+  * When I'm on the `/recipes/:id`, or `/users/:id/recipes` pages:
+    * I can click "Edit" to make permanent changes to the recipes I have posted.
+      * So that I can fix any errors I make in my recipe.
 
-### Deleting FauxTweets
+### Deleting Recipes
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
+* As a logged in user, I want to be able to delete my recipes by clicking a Delete button associated with the recipe anywhere that recipe appears.
+  * When I'm on the `/recipe/:id`, or `/users/:id/recipes` pages:
+    * I can click "Delete" to permanently delete a recipe I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+
+## Ingredients
+
+### Create Ingredients  
+
+* As a logged in user, I want to be able to create ingredient to a recipe.
+  * When I'm on the `/new-recipe` page:
+    * I can write and submit a new ingredient to a recipe.
+      * So that I can share my favorite recipes with my friends.
+
+### Viewing Ingredients
+
+* As a logged in user, I want to be able to view a specific recipe and its associated ingredients and instructions.
+  * When I'm on the `/recipe/:id` page:
+    * I can view the content of the recipe, as well as the associated ingredients and instructions.
+      * So that I can read the recipe and know what ingredients I should be having to cook it.
+
+### Updating Ingredients
+
+* As a logged in user, I want to be able to edit my created recipe ingredient by clicking an Edit button associated with the ingredient anywhere that ingredient appears.
+  * When I'm on the `/recipes/:id`, or `/users/:id/recipes/:id` pages:
+    * I can click "Edit" to make permanent changes to the ingredients that associated with the recipe. 
+      * So that I can fix any errors I make in my ingredients.
+ 
+### Deleting Ingredients
+
+* As a logged in user, I want to be able to delete my ingredient by clicking a Delete button associated with the ingredient anywhere that ingredient appears.
+  * When I'm on the `/recipe/:id`, or `/users/:id/recipes/:id` pages:
+    * I can click "Delete" to permanently delete ingredient I have posted.
+      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+## Ratings
+
+### Create Ratings  
+
+* As a logged in user, I want to be able to give a rating to a specific recipe.
+  * When I'm on the `/recipe/:id` page:
+    * I can write and submit a rating value to a recipe.
+      * So that I can express my opinion in this recipe.
+
+### Viewing Ratings
+
+* As a logged in user, I want to be able to view the ratings of all the recipes.
+  * When I'm on the `/recipe/:id` page:
+    * I can view the rating score for this recipe.
+
+### Updating Ratings
+
+* As a logged in user, I want to be able to edit my created rating by clicking an Edit button associated with the recipe anywhere that recipe appears.
+  * When I'm on the `/recipes/:id` page:
+    * I can click "Edit" to make permanent changes to the rating I gave to a specific recipe.
+      * So that I can fix any errors I make in my recipe.
+
+### Deleting Ratings
+
+* As a logged in user, I want to be able to delete my rating for a specific recipe by clicking a Delete button associated with the rating anywhere that rating appears.
+  * When I'm on the `/recipe/:id` page:
+    * I can click "Delete" to permanently delete rating I have shared.
+      * So that when I realize I shouldn't have publicly rate a recipe wrong so that I can easily remove it.
