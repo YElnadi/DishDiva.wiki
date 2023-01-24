@@ -12,35 +12,35 @@ Live site: <p>
 * Logged out users are directed to the homepage consisting of all recipes from different categories.
 * Demo button for logging in.
 
-## 2. recipes
+## 2. Recipes
 
 * Logged in user can create a recipe.
 * Logged in users can edit and delete their own recipe.
 * Logged in users can read all different recipes.
 
-## 3. ingredients 
+## 3. Ingredients 
 
 * Logged in users can create their ingredients.
 * Logged in users can edit and delete their own ingredients.
 * All users can view and read all recipes ingredients.
 
-## 4. notes
+## 4. Notes
 
 * Logged in user can create a note.
 * Logged in users can edit and delete their own note.
 * Logged in users can read all different notes.
 
-## 4. ratings
+## 4. Ratings
 
 * Logged in user can create a rating.
 * Logged in users can edit and delete their own rating.
 * Logged in users can read all different ratings.
 
-## 5. search bar
+## 5. Search bar
 
 * users can search for recipes and ingredients.
 
-## 6. images
+## 6. Images
 
 * users can add images for their recipes.
 
