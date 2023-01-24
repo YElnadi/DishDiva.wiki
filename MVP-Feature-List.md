@@ -1,36 +1,47 @@
-NotInsta, a social media app, is a website for users to share pictures/posts, see other users posts, and interact with the community by liking and commenting.
+AllTimeRecipes, is a New York Times Cooking clone website that allow users read recipes and create their own favorite ones. also users can look for their favorite recipes and leave a note and rate the recipes they like.<p> 
 
-1. New account creation, log in, log out, and guest/demo login
+Live site: <p>
 
-Users can sign up, log in, and log out.
-Users can use a demo login to try the site.
-Users can't use certain features without logging in (like posting and commenting).
-Logged in users are directed to their home feed where posts made by other users are shown.
-Logged out users are directed to a splash page asking them to login again.
-2. Hosting on Heroku
 
-3. Posts
+## 1. New account creation, log in, log out, and guest/demo login
 
-Logged in users can submit posts with pictures.
-Logged in users can edit and delete their own posts.
-All users can view other users' posts.
-4. Comments
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in.
+* Logged in users are directed to their profile page which displays their created recipes.
+* Logged out users are directed to the homepage consisting of all recipes from different categories.
+* Demo button for logging in.
 
-Logged in users can post comments on posts.
-Logged in users can edit and delete their own comments.
-All users can view the comments on a post
-Future Features
+## 2. recipes
 
-5. Following
+* Logged in user can create a recipe.
+* Logged in users can edit and delete their own recipe.
+* Logged in users can read all different recipes.
 
-Logged in users can follow and unfollow other users.
-Logged in users can view their followers and who they follow.
-6. Likes
+## 3. ingredients 
 
-Logged in users can like and unlike posts
-Bonus Features
+* Logged in users can create their ingredients.
+* Logged in users can edit and delete their own ingredients.
+* All users can view and read all recipes ingredients.
 
-7. AWS Implementation
+## 4. notes
 
-When submitting a post, logged in users can upload image files of approved file extensions.
-8. Search
+* Logged in user can create a note.
+* Logged in users can edit and delete their own note.
+* Logged in users can read all different notes.
+
+## 4. ratings
+
+* Logged in user can create a rating.
+* Logged in users can edit and delete their own rating.
+* Logged in users can read all different ratings.
+
+## 5. search bar
+
+* users can search for recipes and ingredients.
+
+## 6. images
+
+* users can add images for their recipes.
+
+
