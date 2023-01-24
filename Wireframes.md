@@ -1,6 +1,6 @@
-#Styling Choices
+## Styling Choices
 
-###Font Family: Google Fonts "Open Sans Regular 400", "Lato", "Sans-Serif"
+### Font Family: Google Fonts "Open Sans Regular 400", "Lato", "Sans-Serif"
 * Buttons
 * Font Color: #32a852
 * Background Color: #edf0ee
