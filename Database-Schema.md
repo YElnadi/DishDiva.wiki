@@ -1,2 +1,2 @@
-![Screen Shot 2023-01-23 at 3 52 12 PM](https://user-images.githubusercontent.com/103335728/214178246-537f6b6a-2ef5-45bc-bae1-64e052598150.png)
 
+<img width="1330" alt="Screen Shot 2023-01-23 at 10 56 48 PM" src="https://user-images.githubusercontent.com/103335728/214230361-45581cb0-a626-48bb-b23c-c96c6ec91a95.png">
