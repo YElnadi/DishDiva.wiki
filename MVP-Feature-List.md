@@ -1,4 +1,4 @@
-AllTimeRecipes, is a New York Times Cooking clone website that allow users read recipes and create their own favorite ones. also users can look for their favorite recipes and leave a note and rate the recipes they like.<p> 
+AllTimeRecipes, is a New York Times Cooking clone website that allow users read recipes and create their own favorite ones. also users can search for their favorite recipes and leave a note and rate the recipes they like.<p> 
 
 Live site: <p>
 
